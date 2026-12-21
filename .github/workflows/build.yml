@@ -25,7 +25,7 @@ jobs:
           java-version: 21
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6
         with:
           build-scan-publish: ${{ github.event_name != 'pull_request' }}
           build-scan-terms-of-use-url: 'https://gradle.com/terms-of-service'
@@ -99,7 +99,7 @@ jobs:
           java-version: 21
 
       - name: Qodana - Code Inspection
-        uses: JetBrains/qodana-action@ebc36052f1e11cb3d0c02c2de950d70d538d9e30 # v2026.3.2
+        uses: JetBrains/qodana-action@190c8a80ad0bd07a33eab63aa7f0c2f36ce6c623 # v2026.3.4
         with:
           cache-default-branch-only: true
 
@@ -119,7 +119,7 @@ jobs:
           java-version: 21
 
       - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6
         with:
           build-scan-publish: ${{ github.event_name != 'pull_request' }}
           build-scan-terms-of-use-url: 'https://gradle.com/terms-of-service'
